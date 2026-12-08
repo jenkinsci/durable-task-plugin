@@ -53,7 +53,7 @@
         <dependency>
             <groupId>io.jenkins.plugins</groupId>
             <artifactId>lib-durable-task</artifactId>
-            <version>98.v3a_59de814ca_6</version>
+            <version>107.v950e84ca_f981</version>
         </dependency>
         <dependency>
             <groupId>org.jenkins-ci.plugins</groupId>
